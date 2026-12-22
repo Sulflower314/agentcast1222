@@ -1,0 +1,8 @@
+interface:
+  display_name: "AgentCast 1222"
+  short_description: "按额度和思考程度调度本机 Agent"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $agentcast1222 按任务分工、额度通道、工作场景和思考程度调度本机 Agent。"
+
+policy:
+  allow_implicit_invocation: true

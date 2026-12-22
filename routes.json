@@ -1,0 +1,193 @@
+{
+  "version": "1222",
+  "thinking_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+  ],
+  "channels": {
+    "codebuddy-points": {
+      "label": "CodeBuddy 积分",
+      "member": "codebuddy",
+      "frontier": [
+        {
+          "label": "HY4 Flash 免费",
+          "model": "hy4flash-free",
+          "thinking": []
+        },
+        {
+          "label": "DeepSeek Flash",
+          "model": "deepseek-v4.1-flash",
+          "thinking": []
+        },
+        {
+          "label": "MiniMax M4",
+          "model": "minimax-m4",
+          "thinking": []
+        }
+      ],
+      "backup": [
+        {
+          "label": "HY4",
+          "model": "hy4std",
+          "thinking": []
+        }
+      ]
+    },
+    "gemini-antigravity": {
+      "label": "Antigravity Gemini",
+      "member": "antigravity",
+      "manual_account_switch": true,
+      "frontier": [
+        {
+          "label": "Gemini Helium medium",
+          "model": "gemini-helium-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Gemini Neon medium",
+          "model": "gemini-4-neon-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Gemini Neon high",
+          "model": "gemini-4-neon-high",
+          "thinking": ["high"]
+        },
+        {
+          "label": "Gemini Neon xhigh",
+          "model": "gemini-4-neon-xhigh",
+          "thinking": ["xhigh"]
+        }
+      ],
+      "backup": [
+        {
+          "label": "Gemini Hydrogen medium",
+          "model": "gemini-4-hydrogen-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Gemini Hydrogen high",
+          "model": "gemini-4-hydrogen-high",
+          "thinking": ["high"]
+        },
+        {
+          "label": "Gemini Hydrogen xhigh",
+          "model": "gemini-4-hydrogen-xhigh",
+          "thinking": ["xhigh"]
+        },
+        {
+          "label": "Gemini Hydrogen low",
+          "model": "gemini-4-hydrogen-low",
+          "thinking": ["low"]
+        },
+        {
+          "label": "Gemini Carbon medium",
+          "model": "gemini-4-carbon-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Gemini Carbon high",
+          "model": "gemini-4-carbon-high",
+          "thinking": ["high"]
+        },
+        {
+          "label": "Gemini Carbon low",
+          "model": "gemini-4-carbon-low",
+          "thinking": ["low"]
+        }
+      ]
+    },
+    "claude-antigravity": {
+      "label": "Antigravity Claude",
+      "member": "antigravity",
+      "manual_account_switch": true,
+      "frontier": [
+        {
+          "label": "Claude Sonnet medium",
+          "model": "claude-sonnet-5-5-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Claude Sonnet high",
+          "model": "claude-sonnet-5-5-high",
+          "thinking": ["high"]
+        },
+        {
+          "label": "Claude Opus high",
+          "model": "claude-opus-5-5-high",
+          "thinking": ["high"]
+        }
+      ],
+      "backup": [
+        {
+          "label": "Claude Sonnet low",
+          "model": "claude-sonnet-5-5-low",
+          "thinking": ["low"]
+        },
+        {
+          "label": "Claude Opus medium",
+          "model": "claude-opus-5-5-medium",
+          "thinking": ["medium"]
+        },
+        {
+          "label": "Claude Opus low",
+          "model": "claude-opus-5-5-low",
+          "thinking": ["low"]
+        }
+      ]
+    },
+    "gpt-sub2api": {
+      "label": "GPT Sub2API",
+      "member": "codex-sub2api",
+      "frontier": [
+        {
+          "label": "GPT-6.2 Sol",
+          "model": "ccs-sub2api/gpt-6.2-sol",
+          "thinking": ["low", "medium", "high", "xhigh", "max"]
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "model": "ccs-sub2api/gpt-6.3-astra",
+          "thinking": ["low", "high", "xhigh", "max"]
+        }
+      ],
+      "backup": [
+        {
+          "label": "GPT-6.3 Astra medium",
+          "model": "ccs-sub2api/gpt-6.3-astra",
+          "thinking": ["medium"]
+        }
+      ]
+    },
+    "gpt-official": {
+      "label": "GPT 官方额度",
+      "member": "codex-official",
+      "reserve_percent": 20,
+      "special_only": true,
+      "frontier": [
+        {
+          "label": "GPT-6.3 Astra max",
+          "model": "gpt-6.3-astra",
+          "thinking": ["max"]
+        }
+      ],
+      "backup": []
+    },
+    "deepseek-official": {
+      "label": "官方 DeepSeek API",
+      "member": "dsh",
+      "special_only": true,
+      "frontier": [
+        {
+          "label": "DeepSeek 官方 Flash",
+          "model": "deepseek-v4.1-flash",
+          "thinking": []
+        }
+      ],
+      "backup": []
+    }
+  }
+}
