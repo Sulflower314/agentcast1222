@@ -28,13 +28,13 @@
           "label": "Kimi K3.2 Flash",
           "model": "kimi-k3.2-flash",
           "thinking": [],
-          "note": "x0.10 credits，v5.1 43 分追平旗舰，综合性价比高于 MiniMax M4，但 max 档输出较长"
+          "note": "x0.10 credits，v5.1 43 分追平旗舰；CodeBuddy 通道内非前端任务优先选用，max 档输出较长"
         },
         {
           "label": "MiniMax M4",
           "model": "minimax-m4",
           "thinking": [],
-          "note": "x0.35 credits，v5.1 43 分，FrontierCode 略高且输出更精简，作为高质量前沿末位"
+          "note": "x0.35 credits，v5.1 43 分，FrontierCode 略高且输出更精简；CodeBuddy 通道内前端任务优先选用"
         }
       ],
       "backup": [
