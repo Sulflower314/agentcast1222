@@ -32,9 +32,9 @@
         },
         {
           "label": "HY4.1 Flash 免费",
-          "model": "hy4flash-free",
+          "model": "hy4.1-flash",
           "thinking": [],
-          "note": "x0.00 credits，12/24 已原地静默升级为 Hy4.1 Flash（模型 ID 仍为 hy4flash-free，速度+25%、能力追平 Hy4）；零积分免费档，仅在很大量的简单工作或其余前沿不可用时选用"
+          "note": "x0.00 credits，零积分免费档（CodeBuddy 2.191.6+ 正式模型 ID 为 hy4.1-flash）；仅在很大量的简单工作或其余前沿不可用时选用"
         }
       ],
       "backup": [
