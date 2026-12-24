@@ -31,10 +31,10 @@
           "note": "x0.11 credits，输出紧凑、速度快，适合很大量的简单工作或作为高档前沿不可用时的兜底"
         },
         {
-          "label": "HY4 Flash 免费",
+          "label": "HY4.1 Flash 免费",
           "model": "hy4flash-free",
           "thinking": [],
-          "note": "x0.00 credits，零积分免费档，仅在很大量的简单工作或其余前沿不可用时选用"
+          "note": "x0.00 credits，12/24 已原地静默升级为 Hy4.1 Flash（模型 ID 仍为 hy4flash-free，速度+25%、能力追平 Hy4）；零积分免费档，仅在很大量的简单工作或其余前沿不可用时选用"
         }
       ],
       "backup": [
