@@ -36,7 +36,7 @@ description: 让主助手先拆分任务、分配执行成员，再按工作场�
 
 路由配置位于 `~/.config/agentcast1222/routes.json`，或由 `AGENT_CAST_ROUTES` 指定。
 
-- CodeBuddy 前沿池包括 `hy4flash-free`、`deepseek-v4.1-flash` 和 `minimax-m4`
+- CodeBuddy 前沿池包括 `hy4flash-free`、`deepseek-v4.1-flash`、`kimi-k3.2-flash` 和 `minimax-m4`
 - `hy4` 和其他被支配模型只在备用池
 - Gemini、Claude、GPT 分别使用自己的额度通道和前沿池
 - 官方 GPT 至少保留 20%

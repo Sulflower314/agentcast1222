@@ -1,5 +1,5 @@
 {
-  "version": "1222",
+  "version": "1224",
   "thinking_levels": [
     "low",
     "medium",
@@ -15,17 +15,26 @@
         {
           "label": "HY4 Flash 免费",
           "model": "hy4flash-free",
-          "thinking": []
+          "thinking": [],
+          "note": "x0.00 credits，零积分免费前沿"
         },
         {
           "label": "DeepSeek Flash",
           "model": "deepseek-v4.1-flash",
-          "thinking": []
+          "thinking": [],
+          "note": "x0.11 credits，输出紧凑、速度快，实测单任务成本最低的付费 Flash"
+        },
+        {
+          "label": "Kimi K3.2 Flash",
+          "model": "kimi-k3.2-flash",
+          "thinking": [],
+          "note": "x0.10 credits，v5.1 43 分追平旗舰，综合性价比高于 MiniMax M4，但 max 档输出较长"
         },
         {
           "label": "MiniMax M4",
           "model": "minimax-m4",
-          "thinking": []
+          "thinking": [],
+          "note": "x0.35 credits，v5.1 43 分，FrontierCode 略高且输出更精简，作为高质量前沿末位"
         }
       ],
       "backup": [
