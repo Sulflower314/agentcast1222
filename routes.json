@@ -25,16 +25,16 @@
           "note": "x0.35 credits，v5.1 43 分，FrontierCode 略高且输出更精简；CodeBuddy 通道内前端任务优先选用"
         },
         {
-          "label": "DeepSeek Flash",
-          "model": "deepseek-v4.1-flash",
-          "thinking": [],
-          "note": "x0.11 credits，输出紧凑、速度快，适合很大量的简单工作或作为高档前沿不可用时的兜底"
-        },
-        {
           "label": "HY4.1 Flash 免费",
           "model": "hy4.1-flash",
           "thinking": [],
-          "note": "x0.00 credits，零积分免费档（CodeBuddy 2.191.6+ 正式模型 ID 为 hy4.1-flash）；仅在很大量的简单工作或其余前沿不可用时选用"
+          "note": "x0.00 credits，零积分免费档（CodeBuddy 2.191.6+ 正式模型 ID 为 hy4.1-flash）；很大量的简单工作或高档前沿不可用时优先于 DeepSeek Flash"
+        },
+        {
+          "label": "DeepSeek Flash",
+          "model": "deepseek-v4.1-flash",
+          "thinking": [],
+          "note": "x0.11 credits，输出紧凑、速度快，排在 HY4.1 Flash 之后，适合很大量的简单工作或兜底"
         }
       ],
       "backup": [
