@@ -20,7 +20,7 @@ run 先打印对方的最终回答，再打印后续处理提示，最后一行�
 退出码：0 完成；1 调用参数有误，或被护栏拦下（目录不干净、轮数用完）；2 没拿到回答，或该成员刚失败过、未通过测试；
 3 执行完发现护栏被触发（先看它改了什么，再决定结果能不能用）；4 还没初始化；5 在被派出的子助手里调用。
 
-场景是带配置的 Markdown 文件（scenes/*.md，自定义的放 ~/.config/agentcast1222/scenes/）。成员是一条启动命令，不是固定模型：
+场景是带配置的 Markdown 文件（scenes/*.md，自定义的放 ~/.config/agentcast1225/scenes/）。成员是一条启动命令，不是固定模型：
 同一个命令行工具可以通过 --env-file 接入其他模型，配置文件里不存任何密钥。
 """
 from __future__ import annotations
@@ -153,7 +153,7 @@ class CallResult(TypedDict, total=False):
 
 VERSION = "0.1.0"
 HERE = os.path.dirname(os.path.realpath(__file__))
-CONFIG = os.environ.get("AGENT_CAST_CONFIG") or os.path.expanduser("~/.config/agentcast1222/config.json")
+CONFIG = os.environ.get("AGENT_CAST_CONFIG") or os.path.expanduser("~/.config/agentcast1225/config.json")
 ROUTES = os.environ.get("AGENT_CAST_ROUTES") or os.path.join(os.path.dirname(CONFIG), "routes.json")
 MARK = "AGENT_CAST_ACTIVE"  # set for every dispatched agent, so one that finds this skill can't dispatch again
 MINUTES = float(os.environ.get("AGENT_CAST_TIMEOUT", "60"))
@@ -441,7 +441,7 @@ def load_routes(required: bool = True) -> dict[str, Any]:
     if not os.path.exists(path):
         if required:
             raise Fail(f"路由配置不存在（{path}）。请先创建 routes.json。", 4)
-        return {"version": "1222", "thinking_levels": list(VALID_EFFORTS[1:]), "channels": {}}
+        return {"version": "1225", "thinking_levels": list(VALID_EFFORTS[1:]), "channels": {}}
     try:
         with open(path, encoding="utf-8") as f:
             raw = json.load(f)
